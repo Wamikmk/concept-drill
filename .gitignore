@@ -1,0 +1,18 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python (if you ever add tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local notes not meant for the repo
+scratch/
+*.local.md
